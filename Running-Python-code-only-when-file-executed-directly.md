@@ -28,6 +28,6 @@ However, if you import weather_data_sender.py elsewhere:
 import weather_data_sender.py
 ```
 
-then `__name__` is set to the name of the module, i.e. `weather_data_sender`, and nothing under `if __name__ == '__main__':` will be called.
+then `__name__` is set to the name of the module, i.e. `weather_data_sender`, and nothing in the `if __name__ == '__main__':` block will be called.
 
 
