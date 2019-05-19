@@ -16,7 +16,7 @@ if __name__ == "__main__":
     WeatherDataSender().push_data()
 ```
 
-`__name__` is a special variable in Python which is set to the name of the current module, except when the module has been executed directly, in which case it is set to `__main__`. That means that anything that comes after `if __name__ == '__main__':` will be run only when you explicitly run your file, e.g. from the command line, like this:
+`__name__` is a special variable in Python which is set to the name of the current module, except when the module has been executed directly, in which case it is set to `__main__`. That means that anything that comes in the `if __name__ == '__main__':` block will be run only when you explicitly run your file, e.g. from the command line, like this:
 
 ```script
 > python3 weather_data_sender.py
