@@ -22,7 +22,7 @@ if __name__ == "__main__":
 > python3 weather_data_sender.py
 ```
 
-However, if you import weather_data_sender.py elsewhere:
+However, if you import `weather_data_sender.py` elsewhere:
 
 ```python
 import weather_data_sender.py
