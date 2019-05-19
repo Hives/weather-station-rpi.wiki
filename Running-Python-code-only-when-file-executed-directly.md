@@ -7,8 +7,10 @@ You should get in the habit of using this almost always.
 class WeatherDataSender:
     def __init(self, ... ):
         # etc...
+    def push_data(self):
+        # etc...
 
-# ...
+# and then at the bottom:
 
 if __name__ == "__main__":
     WeatherDataSender().push_data()
