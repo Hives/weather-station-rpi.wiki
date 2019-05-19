@@ -16,7 +16,7 @@ if __name__ == "__main__":
     WeatherDataSender().push_data()
 ```
 
-Anything that comes after `if __name__ == '__main__':` will be run only when you explicitly run your file, like this:
+`__name__` is a special variable in Python which is set to the name of the current module, except when the module has been executed directly, in which case it is set to `__main__`. That means that anything that comes after `if __name__ == '__main__':` will be run only when you explicitly run your file, e.g. from the command line, like this:
 
 ```script
 > python3 weather_data_sender.py
@@ -27,6 +27,6 @@ However, if you import weather_data_sender.py elsewhere:
 ```python
 import weather_data_sender.py
 ```
-Nothing under `if __name__ == '__main__':` will be called.
+Then `__name__` is set to the name of the module, i.e. `weather_data_sender`, and nothing under `if __name__ == '__main__':` will be called.
 
 
