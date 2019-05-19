@@ -30,4 +30,4 @@ import weather_data_sender.py
 
 then `__name__` is set to the name of the module, i.e. `weather_data_sender`, and nothing in the `if __name__ == '__main__':` block will be called.
 
-
+So by doing this we can run our program by executing the file explicitly, but it won't run when we run our tests because in that situation it's being imported from a different file.
