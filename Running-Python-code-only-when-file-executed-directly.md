@@ -2,7 +2,13 @@
 You should get in the habit of using this almost always.
 
 ```python
-# weather_data_sender.py bottom of code
+# weather_data_sender.py
+
+class WeatherDataSender:
+    def __init(self, ... ):
+        # etc...
+
+# ...
 
 if __name__ == "__main__":
     WeatherDataSender().push_data()
